@@ -45,11 +45,11 @@ I have also managed to create a user registration function connected to an sqlit
 
 Jeremie : 
 
-Personally, I first focused my work on building the website and dealing with Flask (creating pages ect...). Then I worked linking Mathieu’s scrape function and Avantika’s moving average function together). How to call them and pass them arguments, how to implement the POST method. We then shared our work together and from there the project improved organically, each of us making small modifications. 
-       
-      In the end I worked on the overall structure of the project to make sure it fits python projects architecture standards. Some of the code needed to be broken down in different files.  For example I cleaned the Flask app, taking most of the code out of it and putting into tomorrows_price.py where we call each functions (instead of having the scrape function being called inside the moving_average one). Finally, I tried to make the code a bit more readable by using pycodestyle and wrote pydocs. 
+   Personally, I first focused my work on building the website and dealing with Flask (creating pages ect...). Then I worked linking Mathieu’s scrape function and Avantika’s moving average function together). How to call them and pass them arguments, how to implement the POST method. We then shared our work together and from there the project improved organically, each of us making small modifications. 
+   
+   In the end I worked on the overall structure of the project to make sure it fits python projects architecture standards. Some of the code needed to be broken down in different files.  For example I cleaned the Flask app, taking most of the code out of it and putting into tomorrows_price.py where we call each functions (instead of having the scrape function being called inside the moving_average one). Finally, I tried to make the code a bit more readable by using pycodestyle and wrote pydocs. 
 
-     I intend to continue working on the project after the holiday. Indeed, for me the initial aim of the project was to learn ML techniques which I haven’t had time to do due to other course work. I am very happy with what we have done, considering all of us started from scratch in python, now I would like to implement other predictions function and an actual stock trading strategy. 
+   I intend to continue working on the project after the holiday. Indeed, for me the initial aim of the project was to learn ML techniques which I haven’t had time to do due to other course work. I am very happy with what we have done, considering all of us started from scratch in python, now I would like to implement other predictions function and an actual stock trading strategy. 
  
 
 Avantika:
