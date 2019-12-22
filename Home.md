@@ -1,4 +1,5 @@
-Welcome to the Centrale-Python-Tardy-Gupta-Feron wiki!
+Welcome to our wiki!
+Contributors: Mathieu Tardy ; Avantika Gupta ; Jeremie Feron
 
 This project was submitted as a coursework for Mr.Teboul's Python Class at Centrale Supélec. 
 The following describe how we came about building a stock_predictor app, what role each of us had and what we have learnt from this experience. 
