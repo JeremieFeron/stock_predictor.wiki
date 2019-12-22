@@ -6,6 +6,7 @@ The following describe how we came about building a stock_predictor app, what ro
 1. A brief project description
 2. How we got there 
 3. Division of the work 
+4. What's next
 
 
 
@@ -61,3 +62,16 @@ Avantika:
   Like Jeremie said, one of the main reasons we chose this topic was to set foot in the world of Machine Learning. I also learned a lot from Mathieu & Jeremie about scraping and building the front-end, and am glad to have worked with teammates that constantly strived to improve the project. 
 
 We do intend to work on this further and add functionalities to it, and also make it more user-friendly. 
+
+
+#  4.      What's next
+
+As you will notice if you look into the files of the project some of the functions we created are not displayed / used on the website yet. Of the 3 options you have on the landing page, only the first one is 'finished'
+ - The comparator_prediction Makes stock price prediction on 1-500 firms of the S&P500 firms. But so far the 
+   prediction is only the mean of the previous stock prices. We are working to improve it.
+ - Some of the function in the mooving_average.py are inactive. 
+ - The optimization file is also not connected to the website yet, it contains a portfolio_allocation function. 
+   If given a list of tickers, the function can returns the best portfolio allocation to choose in order to 
+   minimize overall variance for a specific epxpected return. 
+
+Thank you if you red until there. Hopefully this text gave you an idea of how we worked on the project and where it is heading !
