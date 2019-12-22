@@ -14,9 +14,9 @@ The following describe how we came about building a stock_predictor app, what ro
 
 We built a web-based stock prediction app. In short, it allows user to enter a traded company’s name and get a prediction for tomorrows’ stock closing price. 
 	The app has three core components: 
--	The scraper: a function that, from the company name or ticker the user entered, retrieves the financial information about the company’s stock price for the last year and transforms it into a data frame.
--	The prediction algorithms (for now mainly moving average): run on the outputted dataframe from the scrape function and give a prediction for tomorrows closing price. 
--	The webapp: Links the function together, allows to call them, pass them arguments through a POST method and display their results via html web pages. 
+-	The scrape function, built from BeautiffulSoup, it takes company name (or ticker) the user entered, retrieves the financial information about the company’s stock price for the last year on yahoo finance and transforms it into a data frame.
+-	The prediction algorithms (for now mainly moving average): run on the outputted dataframe from the scrape function and gives a prediction for tomorrows closing price. 
+-	The Flask app, Links the functions together, allows to call them, pass them arguments through a POST method and display their results via html web pages. 
 
 
 # 2.       How we got there 
